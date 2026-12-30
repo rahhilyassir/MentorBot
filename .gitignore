@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets / configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.secrets/
+
+# Données générées à l'exécution
+app/data/audio/*.wav
+app/data/sandbox/
+app/data/mentor_history.db
+app/data/uploads/
+*.log
+
+# ============================================================
+# Agents de codage IA — configuration, sessions et artefacts
+# (fichiers locaux de développement, jamais publiés)
+# ============================================================
+
+# Dossiers d'outils / assistants de code
+**/.claude/
+**/.cursor/
+**/.codex/
+**/.copilot/
+**/.opencode/
+**/.gemini/
+**/.windsurf/
+**/.cline/
+**/.roo/
+**/.kilocode/
+**/.kiro/
+**/.continue/
+**/.aider/
+**/.augment/
+**/.amazonq/
+**/.tabnine/
+**/.zed/
+**/.agents/
+**/.agent/
+**/.ai/
+**/.prompts/
+
+# Fichiers d'instructions, règles et mémoire des agents
+**/AGENTS.md
+**/AGENT.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+**/GEMINI.md
+**/CODEX.md
+**/.cursorrules
+**/.cursorignore
+**/.cursorindexingignore
+**/.windsurfrules
+**/.clinerules
+**/.clineignore
+**/.aider*
+**/.goosehints
+**/.rules
+.cursorrules
+.windsurfrules
+.clinerules
+.aider*
+opencode.json
+opencode.jsonc
+**/.github/copilot-instructions.md
+**/.github/instructions/
+**/.github/prompts/
+**/.github/chatmodes/
+
+# Sessions, transcriptions, plans et prompts générés par les agents
+*.agent.md
+*.prompt.md
+*.transcript.jsonl
+*.chatlog
+*.chat.json
+.ai-sessions/
+.agent-sessions/
+.agent-scratch/
+.agent-tmp/
+agent-notes/
+agent-logs/
+
+# Node (non requis : three.js est vendorisé dans app/frontend/vendor)
+node_modules/
+
+# Livrables locaux non publiés (rapport, présentation, vidéo de démonstration)
+/docs/
+/presentation/
+/demo/
+
+# Système
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mutable_default",
+    "title": "Argument par défaut mutable",
+    "file": "mutable_default.py",
+    "label": "mutable_default",
+    "description": "Une fonction utilise une liste vide comme valeur par défaut et la modifie.",
+    "code": "def ajouter_element(element, liste=[]):\n    \"\"\"Ajoute un élément à la liste et retourne la liste.\"\"\"\n    liste.append(element)\n    return liste\n\n\nif __name__ == \"__main__\":\n    print(ajouter_element(\"a\"))\n    print(ajouter_element(\"b\"))\n"
+  },
+  {
+    "id": "off_by_one",
+    "title": "Erreur d'indice (off-by-one)",
+    "file": "off_by_one.py",
+    "label": "off_by_one",
+    "description": "La boucle parcourt la liste et tente d'afficher l'élément suivant, ce qui dépasse la borne.",
+    "code": "def afficher_suivants(nombres):\n    \"\"\"Affiche l'élément suivant pour chaque position de la liste.\"\"\"\n    for i in range(len(nombres)):\n        print(nombres[i + 1])\n\n\nif __name__ == \"__main__\":\n    afficher_suivants([10, 20, 30])\n"
+  },
+  {
+    "id": "resource_leak",
+    "title": "Fichier non fermé",
+    "file": "resource_leak.py",
+    "label": "resource_leak",
+    "description": "Le fichier est ouvert sans bloc with ni appel à close().",
+    "code": "def lire_fichier(chemin):\n    \"\"\"Lit tout le contenu d'un fichier texte et le retourne.\"\"\"\n    fichier = open(chemin, \"r\", encoding=\"utf-8\")\n    contenu = fichier.read()\n    return contenu\n\n\nif __name__ == \"__main__\":\n    print(lire_fichier(\"donnees.txt\"))\n"
+  },
+  {
+    "id": "infinite_loop",
+    "title": "Boucle infinie",
+    "file": "infinite_loop.py",
+    "label": "infinite_loop",
+    "description": "Le compteur de la boucle while n'est jamais incrémenté.",
+    "code": "def compter_jusqua(n):\n    \"\"\"Affiche les entiers de 0 à n - 1.\"\"\"\n    i = 0\n    while i < n:\n        print(i)\n\n\nif __name__ == \"__main__\":\n    compter_jusqua(5)\n"
+  },
+  {
+    "id": "missing_return",
+    "title": "Valeur de retour manquante",
+    "file": "missing_return.py",
+    "label": "missing_return",
+    "description": "La fonction calcule un résultat mais ne le retourne jamais.",
+    "code": "def calculer_carre(x):\n    \"\"\"Calcule le carré d'un nombre.\"\"\"\n    resultat = x * x\n\n\nif __name__ == \"__main__\":\n    print(calculer_carre(4))\n"
+  },
+  {
+    "id": "none_dereference",
+    "title": "Déréférencement de None",
+    "file": "none_dereference.py",
+    "label": "none_dereference",
+    "description": "La fonction appelle strip() sans vérifier si le texte vaut None.",
+    "code": "def normaliser_texte(texte):\n    \"\"\"Nettoie un texte en supprimant les espaces et en le mettant en minuscules.\"\"\"\n    return texte.strip().lower()\n\n\nif __name__ == \"__main__\":\n    print(normaliser_texte(None))\n"
+  },
+  {
+    "id": "clean",
+    "title": "Code correct (moyenne robuste)",
+    "file": "clean.py",
+    "label": "clean",
+    "description": "Une fonction correcte qui gère le cas de la liste vide.",
+    "code": "def calculer_moyenne(notes):\n    \"\"\"Retourne la moyenne des notes, ou 0.0 si la liste est vide.\"\"\"\n    if not notes:\n        return 0.0\n    return sum(notes) / len(notes)\n\n\nif __name__ == \"__main__\":\n    print(calculer_moyenne([12, 15, 9]))\n    print(calculer_moyenne([]))\n"
+  }
+]

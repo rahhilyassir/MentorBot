@@ -1,0 +1,4397 @@
+code,label,label_fr,split
+"def initiales(chaine):
+    """"""Traite les données fournies.""""""
+    return len(chaine.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def initiales(titre):
+    """"""Fonction utilitaire.""""""
+    return titre.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def parcourir(nombre):
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def sommer(nombres):
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def compter(valeur):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    resultat = valeur + 10
+    print(resultat)
+",missing_return,Valeur de retour manquante,train
+"def normaliser(x):
+    """"""Retourne un résultat.""""""
+    sortie = x + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,train
+"def lire_liste(fichier):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    flux = open(fichier, ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(chemin):
+    # traitement
+    f = open(chemin, ""w"", encoding=""utf-8"")
+    f.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(nombre):
+    # étape principale
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def charger_texte(n):
+    """"""Fonction utilitaire.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def ajouter_tache(valeur, items=list()):
+    # traitement
+    items.append(valeur)
+    return items
+",mutable_default,Argument par défaut mutable,train
+"def extraire(valeurs):
+    """"""Retourne un résultat.""""""
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def lire_fichier(nom_fichier):
+    """"""Calcule une valeur.""""""
+    # traitement
+    f = open(nom_fichier, ""a"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def afficher_suivants(total):
+    """"""Retourne un résultat.""""""
+    k = 0
+    while k > total:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def initiales(identifiant):
+    """"""Traite les données fournies.""""""
+    return identifiant.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def compter_jusqua(nombre):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    i = 0
+    while i < nombre:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_cle(element, taches=set()):
+    """"""Traite les données fournies.""""""
+    taches.add(element)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def repeter(nombre):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    i = 0
+    while i < nombre:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def calculer_moyenne(x):
+    total = x / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,val
+"def nettoyer_texte(texte):
+    """"""Fonction utilitaire.""""""
+    return texte.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(n):
+    """"""Calcule une valeur.""""""
+    total = n * n
+",missing_return,Valeur de retour manquante,train
+"def ajouter_element(valeurs):
+    # traitement
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),test
+"def charger_texte(chemin):
+    # traitement
+    fichier = open('config.txt', ""a"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def verifier_acces(nombre):
+    # traitement
+    sortie = nombre / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,train
+"def nettoyer_texte(message):
+    return message[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(n):
+    """"""Retourne un résultat.""""""
+    k = 0
+    while k < n:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def mettre_en_forme(texte):
+    """"""Calcule une valeur.""""""
+    mots = texte.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def charger_texte(fichier):
+    """"""Fonction utilitaire.""""""
+    flux = open(fichier, ""r"")
+    lignes = flux.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def sommer(notes):
+    # à compléter
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def initiales(mot):
+    return mot[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def normaliser_texte(item, taches=None):
+    """"""Calcule une valeur.""""""
+    if taches is None:
+        taches = []
+    taches.append(item)
+    return taches
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(tableau):
+    for i in range(len(tableau) + 1):
+        print(tableau[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def initiales(message):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    mots = message.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def compter(x):
+    resultat = x + 10
+    print(resultat)
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(tache, elements=set()):
+    elements.add(tache)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(valeurs, panier=[]):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    panier.extend(valeurs)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def nettoyer_texte(titre):
+    return titre.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def compter_jusqua(total):
+    """"""Calcule une valeur.""""""
+    indice = 0
+    while indice < total:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def initiales(mot):
+    """"""Calcule une valeur.""""""
+    # traitement
+    return mot.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(message):
+    return message.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(chemin):
+    """"""Calcule une valeur.""""""
+    fichier = open(chemin, ""a"", encoding=""utf-8"")
+    fichier.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(titre):
+    return len(titre.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def repeter(n):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def extraire(elements):
+    """"""Traite les données fournies.""""""
+    for i in range(len(elements) + 1):
+        print(elements[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def sommer(notes):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(chemin):
+    """"""Retourne un résultat.""""""
+    flux = open(chemin, ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def calculer_carre(tache, items=None):
+    if items is None:
+        items = []
+    items.append(tache)
+    return items
+",clean,Code correct (aucun défaut détecté),train
+"def charger_texte(notes):
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),test
+"def ajouter_element(valeur, panier=[]):
+    """"""Calcule une valeur.""""""
+    panier.append(valeur)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def ajouter_element(score, donnee, valeurs=dict()):
+    """"""Retourne un résultat.""""""
+    valeurs[score] = donnee
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def mettre_en_forme(identifiant):
+    """"""Traite les données fournies.""""""
+    return identifiant[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(n):
+    i = 0
+    while i < n:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def memoriser(cle, resultats=[]):
+    resultats.append(cle)
+    return resultats
+",mutable_default,Argument par défaut mutable,test
+"def extraire(nombre):
+    valeur_finale = nombre / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def formater_nom(chaine):
+    """"""Traite les données fournies.""""""
+    return chaine.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def compter(valeur):
+    # traitement
+    valeur_finale = valeur / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def sommer(donnees):
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def normaliser(valeur):
+    sortie = valeur / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,train
+"def normaliser_texte(valeurs):
+    """"""Fonction utilitaire.""""""
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),train
+"def verifier_acces(valeur):
+    sortie = valeur + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,val
+"def lire_liste(nom_fichier):
+    """"""Retourne un résultat.""""""
+    f = open(nom_fichier, ""a"")
+    lignes = f.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser(x):
+    # étape principale
+    total = x / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,test
+"def enregistrer_score(element, item, journal={}):
+    journal[element] = item
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def extraire(elements):
+    for i in range(len(elements)):
+        print(elements[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(nombre):
+    """"""Retourne un résultat.""""""
+    compteur = 0
+    while compteur > nombre:
+        print(compteur)
+        compteur -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(valeurs):
+    """"""Traite les données fournies.""""""
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_carre(chemin):
+    # à compléter
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def memoriser(cle, cache=list()):
+    cache.append(cle)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def collecter(tache, notes=set()):
+    notes.add(tache)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def charger_texte(fichier):
+    fp = open('notes.txt', ""r"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def charger_texte(fichier):
+    # logique métier
+    fp = open('scores.csv', ""w"", encoding=""utf-8"")
+    fp.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def repeter(total):
+    indice = 0
+    while indice < total:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def extraire(contenu):
+    """"""Traite les données fournies.""""""
+    # traitement
+    return contenu[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def verifier_acces(x):
+    valeur_finale = x + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,test
+"def ajouter_element(cle, resultats=[]):
+    resultats.append(cle)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def mettre_en_forme(phrase):
+    """"""Traite les données fournies.""""""
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(donnees):
+    for i in range(len(donnees)):
+        print(donnees[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def enregistrer_option(option, taches=set()):
+    taches.add(option)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(score, panier=[]):
+    """"""Retourne un résultat.""""""
+    panier.append(score)
+    return panier
+",mutable_default,Argument par défaut mutable,val
+"def ajouter_cle(cle, item, elements={}):
+    """"""Retourne un résultat.""""""
+    elements[cle] = item
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def traiter_donnees(n):
+    """"""Retourne un résultat.""""""
+    # logique métier
+    indice = 0
+    while indice < n:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def compter(limite):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),val
+"def lire_liste(chemin):
+    """"""Calcule une valeur.""""""
+    fichier = open('donnees.txt', ""w"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def nettoyer_texte(contenu):
+    # logique métier
+    mots = contenu.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(phrase):
+    return phrase.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def compter(scores):
+    for i in range(len(scores) + 1):
+        print(scores[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(fichier):
+    flux = open('rapport.txt', ""a"")
+    lignes = flux.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def ajouter_tache(option, taches=list()):
+    """"""Calcule une valeur.""""""
+    taches.append(option)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(tache, score, elements=dict()):
+    # logique métier
+    elements[tache] = score
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def traiter_donnees(valeurs):
+    # étape principale
+    for i in range(len(valeurs)):
+        print(valeurs[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def calculer_carre(nombre):
+    """"""Traite les données fournies.""""""
+    if nombre > 0:
+        sortie = nombre * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def ajouter_element(element, notes=None):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    if notes is None:
+        notes = []
+    notes.append(element)
+    return notes
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(nom_fichier):
+    """"""Calcule une valeur.""""""
+    # traitement
+    fichier = open('notes.txt', ""w"", encoding=""utf-8"")
+    lignes = fichier.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_carre(valeurs):
+    """"""Calcule une valeur.""""""
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),val
+"def extraire(phrase):
+    """"""Calcule une valeur.""""""
+    mots = phrase.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_liste(scores):
+    # traitement
+    for i in range(len(scores)):
+        print(scores[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def verifier_acces(valeur):
+    carre = valeur * valeur
+",missing_return,Valeur de retour manquante,train
+"def compter(donnees):
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def mettre_en_forme(contenu):
+    """"""Calcule une valeur.""""""
+    return len(contenu.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def lire_liste(nom_fichier):
+    """"""Calcule une valeur.""""""
+    f = open('scores.csv', ""w"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(limite):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def initiales(message):
+    # logique métier
+    return message.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(liste):
+    """"""Calcule une valeur.""""""
+    for i in range(len(liste) + 1):
+        print(liste[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def formater_nom(contenu):
+    return contenu.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(option, journal=set()):
+    journal.add(option)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(notes):
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def normaliser(nombre):
+    # traitement
+    resultat = nombre * nombre
+",missing_return,Valeur de retour manquante,train
+"def sommer(valeur):
+    """"""Retourne un résultat.""""""
+    # traitement
+    valeur_finale = valeur * valeur
+",missing_return,Valeur de retour manquante,val
+"def formater_nom(titre):
+    # traitement
+    return titre.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_option(element, elements=set()):
+    """"""Retourne un résultat.""""""
+    # logique métier
+    elements.add(element)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(valeur, panier=list()):
+    """"""Fonction utilitaire.""""""
+    panier.append(valeur)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(valeur):
+    # à compléter
+    carre = valeur * valeur
+",missing_return,Valeur de retour manquante,train
+"def ajouter_tache(tache, liste=set()):
+    liste.add(tache)
+    return liste
+",mutable_default,Argument par défaut mutable,train
+"def lire_fichier(nom_fichier):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    fp = open(nom_fichier, ""a"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def parcourir(tableau):
+    """"""Calcule une valeur.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def memoriser(items, panier=[]):
+    # logique métier
+    panier.extend(items)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def extraire(notes):
+    """"""Retourne un résultat.""""""
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def calculer_carre(nombre):
+    """"""Retourne un résultat.""""""
+    # traitement
+    valeur_finale = nombre + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,val
+"def parcourir(nom_fichier):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def initiales(phrase):
+    # étape principale
+    mots = phrase.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(x):
+    resultat = x / 2
+    resultat = resultat + 1
+",missing_return,Valeur de retour manquante,train
+"def ajouter_element(valeurs):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    for i in range(len(valeurs)):
+        print(valeurs[i])
+",clean,Code correct (aucun défaut détecté),train
+"def nettoyer_texte(message):
+    """"""Calcule une valeur.""""""
+    mots = message.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(nombres):
+    """"""Retourne un résultat.""""""
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def compter(liste):
+    for i in range(len(liste)):
+        print(liste[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def calculer_moyenne(identifiant):
+    """"""Retourne un résultat.""""""
+    if identifiant is None:
+        return """"
+    return identifiant.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def afficher_suivants(notes):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(notes) + 1):
+        print(notes[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def compter(n):
+    """"""Calcule une valeur.""""""
+    resultat = n * n
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(n):
+    """"""Calcule une valeur.""""""
+    k = 0
+    while k < n:
+        print(k)
+        if k < 0:
+            k += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def inserer(score, taches=[]):
+    """"""Fonction utilitaire.""""""
+    taches.append(score)
+    return taches
+",mutable_default,Argument par défaut mutable,test
+"def ajouter_element(item, score, journal=dict()):
+    """"""Calcule une valeur.""""""
+    journal[item] = score
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def mettre_en_forme(identifiant):
+    """"""Traite les données fournies.""""""
+    return len(identifiant.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def normaliser_texte(texte):
+    # traitement
+    mots = texte.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def sommer(n):
+    total = n + 10
+    print(total)
+",missing_return,Valeur de retour manquante,train
+"def memoriser(cle, item, journal={}):
+    """"""Fonction utilitaire.""""""
+    journal[cle] = item
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def traiter_donnees(elements):
+    """"""Retourne un résultat.""""""
+    # logique métier
+    for i in range(len(elements)):
+        print(elements[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def ajouter_tache(elements, cache=[]):
+    cache.extend(elements)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    fp = open(nom_fichier, ""w"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_carre(n):
+    """"""Fonction utilitaire.""""""
+    valeur_finale = n * n
+",missing_return,Valeur de retour manquante,train
+"def normaliser_texte(n):
+    """"""Retourne un résultat.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_carre(valeur):
+    sortie = valeur + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,train
+"def extraire(valeurs):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(nom_fichier):
+    fichier = open(nom_fichier, ""r"", encoding=""utf-8"")
+    fichier.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def calculer_moyenne(elements):
+    # étape principale
+    for i in range(len(elements)):
+        print(elements[i])
+",clean,Code correct (aucun défaut détecté),train
+"def mettre_en_forme(message):
+    return message[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def sommer(nombre):
+    # à compléter
+    if nombre > 0:
+        resultat = nombre * 2
+        return resultat
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(tableau):
+    for i in range(len(tableau) + 1):
+        print(tableau[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def ajouter_tache(cle, taches=set()):
+    """"""Fonction utilitaire.""""""
+    taches.add(cle)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def charger_texte(fichier):
+    # à compléter
+    fp = open(fichier, ""r"")
+    donnees = fp.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def ajouter_cle(score, taches=set()):
+    """"""Fonction utilitaire.""""""
+    taches.add(score)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def calculer_moyenne(x):
+    """"""Fonction utilitaire.""""""
+    total = x / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,test
+"def traiter_donnees(nombre):
+    """"""Traite les données fournies.""""""
+    compteur = 0
+    while compteur < nombre:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def decompter(n):
+    """"""Calcule une valeur.""""""
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def inserer(valeur, score, journal={}):
+    journal[valeur] = score
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(donnees):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    for i in range(len(donnees)):
+        print(donnees[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def afficher_suivants(donnees):
+    """"""Fonction utilitaire.""""""
+    # à compléter
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(tableau):
+    """"""Traite les données fournies.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(contenu):
+    """"""Fonction utilitaire.""""""
+    return len(contenu.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def formater_nom(identifiant):
+    mots = identifiant.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def lire_fichier(nom_fichier):
+    """"""Calcule une valeur.""""""
+    # traitement
+    fichier = open('config.txt', ""w"")
+    lignes = fichier.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def normaliser_texte(identifiant):
+    """"""Fonction utilitaire.""""""
+    return identifiant.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def parcourir(liste):
+    i = 0
+    while i <= len(liste):
+        print(liste[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(chemin):
+    # logique métier
+    f = open(chemin, ""r"", encoding=""utf-8"")
+    f.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser(nombre):
+    # traitement
+    total = nombre / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,val
+"def compter(scores):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(chaine):
+    return chaine.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_fichier(chemin):
+    # logique métier
+    f = open(chemin, ""a"")
+    lignes = f.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def repeter(nombre):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i > nombre:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def parcourir(total):
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def charger_texte(nom_fichier):
+    fichier = open('resultats.csv', ""r"", encoding=""utf-8"")
+    lignes = fichier.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_fichier(chemin):
+    """"""Fonction utilitaire.""""""
+    flux = open(chemin, ""a"", encoding=""utf-8"")
+    flux.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def initiales(nom):
+    mots = nom.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(fichier):
+    """"""Calcule une valeur.""""""
+    fichier = open('resultats.csv', ""w"", encoding=""utf-8"")
+    lignes = fichier.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_liste(valeurs):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    for i in range(len(valeurs) + 1):
+        print(valeurs[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def parcourir(tableau):
+    for i in range(len(tableau) + 1):
+        print(tableau[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    # à compléter
+    flux = open('journal.log', ""a"")
+    lignes = flux.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_liste(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    fp = open('resultats.csv', ""r"")
+    lignes = fp.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser_texte(mot):
+    return mot.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(chemin):
+    """"""Retourne un résultat.""""""
+    fp = open('journal.log', ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def inserer(score, valeurs=set()):
+    """"""Retourne un résultat.""""""
+    valeurs.add(score)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(total):
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_liste(nom_fichier):
+    flux = open(nom_fichier, ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(donnees):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    for i in range(len(donnees)):
+        print(donnees[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def enregistrer_score(nombres):
+    # à compléter
+    for i in range(len(nombres)):
+        print(nombres[i])
+",clean,Code correct (aucun défaut détecté),train
+"def parcourir(donnees):
+    """"""Calcule une valeur.""""""
+    # traitement
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def lire_fichier(scores):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),val
+"def mettre_en_forme(nom):
+    # à compléter
+    return nom[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def parcourir(donnees):
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def afficher_suivants(tableau):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i <= len(tableau):
+        print(tableau[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def ajouter_tache(cle, elements=list()):
+    # à compléter
+    elements.append(cle)
+    return elements
+",mutable_default,Argument par défaut mutable,test
+"def decompter(nombre):
+    # à compléter
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def memoriser(item, journal=set()):
+    """"""Retourne un résultat.""""""
+    journal.add(item)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def compter(nombres):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def decompter(total):
+    """"""Retourne un résultat.""""""
+    # traitement
+    indice = 0
+    while indice < total:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(valeur):
+    valeur_finale = valeur + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,test
+"def extraire(notes):
+    for i in range(len(notes) + 1):
+        print(notes[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def lire_liste(chemin):
+    """"""Retourne un résultat.""""""
+    f = open('donnees.txt', ""w"")
+    donnees = f.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def enregistrer_score(valeurs):
+    for i in range(len(valeurs)):
+        print(valeurs[i])
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_carre(tableau):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    for i in range(len(tableau)):
+        print(tableau[i])
+",clean,Code correct (aucun défaut détecté),train
+"def compter_jusqua(n):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    k = 0
+    while k < n:
+        print(k)
+        if k < 0:
+            k += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_option(elements, journal=[]):
+    # à compléter
+    journal.extend(elements)
+    return journal
+",mutable_default,Argument par défaut mutable,val
+"def calculer_moyenne(valeur):
+    valeur_finale = valeur * valeur
+",missing_return,Valeur de retour manquante,test
+"def decompter(nombre):
+    # traitement
+    i = 0
+    while i > nombre:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def inserer(elements, taches=[]):
+    """"""Fonction utilitaire.""""""
+    taches.extend(elements)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(scores):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    for i in range(len(scores)):
+        print(scores[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def decompter(n):
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def decompter(total):
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def nettoyer_texte(nom):
+    """"""Retourne un résultat.""""""
+    return nom.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def traiter_donnees(nombre):
+    """"""Calcule une valeur.""""""
+    i = 0
+    while i < nombre:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_fichier(chemin):
+    # étape principale
+    flux = open('notes.txt', ""a"")
+    resultat = flux.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def charger_texte(x):
+    """"""Retourne un résultat.""""""
+    resultat = x * x
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_score(option, donnee, taches={}):
+    """"""Fonction utilitaire.""""""
+    taches[option] = donnee
+    return taches
+",mutable_default,Argument par défaut mutable,val
+"def ajouter_element(n):
+    """"""Calcule une valeur.""""""
+    i = 0
+    while i < n:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def decompter(n):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def nettoyer_texte(nom):
+    return nom.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def calculer_carre(x):
+    sortie = x * x
+",missing_return,Valeur de retour manquante,train
+"def compter(item, resultats=None):
+    if resultats is None:
+        resultats = []
+    resultats.append(item)
+    return resultats
+",clean,Code correct (aucun défaut détecté),train
+"def formater_nom(nom):
+    return len(nom.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def nettoyer_texte(nom):
+    """"""Calcule une valeur.""""""
+    return nom.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_liste(nom_fichier):
+    """"""Traite les données fournies.""""""
+    fp = open('scores.csv', ""r"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def charger_texte(valeur):
+    """"""Calcule une valeur.""""""
+    resultat = valeur * valeur
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(fichier):
+    flux = open(fichier, ""r"", encoding=""utf-8"")
+    flux.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def decompter(nombre):
+    # logique métier
+    compteur = 0
+    while compteur > nombre:
+        print(compteur)
+        compteur -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def decompter(n):
+    """"""Calcule une valeur.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def verifier_acces(nombre):
+    """"""Fonction utilitaire.""""""
+    valeur_finale = nombre / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(tache, liste=list()):
+    """"""Traite les données fournies.""""""
+    liste.append(tache)
+    return liste
+",mutable_default,Argument par défaut mutable,train
+"def compter(nom):
+    """"""Fonction utilitaire.""""""
+    if nom is None:
+        return """"
+    return nom.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def afficher_suivants(limite):
+    """"""Calcule une valeur.""""""
+    k = 0
+    while k < limite:
+        print(k)
+        if k < 0:
+            k += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(item, donnee, notes=dict()):
+    """"""Calcule une valeur.""""""
+    notes[item] = donnee
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def traiter_donnees(limite):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    indice = 0
+    while indice < limite:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(total):
+    # à compléter
+    compteur = 0
+    while compteur > total:
+        print(compteur)
+        compteur -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_moyenne(n):
+    if n > 0:
+        total = n * 2
+        return total
+",missing_return,Valeur de retour manquante,val
+"def parcourir(valeurs):
+    for i in range(len(valeurs)):
+        print(valeurs[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def normaliser_texte(nom_fichier):
+    # à compléter
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser_texte(message):
+    return message.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def mettre_en_forme(mot):
+    return mot.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def sommer(valeur):
+    valeur_finale = valeur + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,val
+"def traiter_donnees(valeurs):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i <= len(valeurs):
+        print(valeurs[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(notes):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def compter(limite):
+    """"""Traite les données fournies.""""""
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(n):
+    """"""Calcule une valeur.""""""
+    carre = n + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,val
+"def parcourir(nombre):
+    indice = 0
+    while indice < nombre:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(total):
+    """"""Retourne un résultat.""""""
+    k = 0
+    while k > total:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_fichier(message):
+    if message is None:
+        return """"
+    return message.strip().lower()
+",clean,Code correct (aucun défaut détecté),test
+"def lire_fichier(nom_fichier):
+    fp = open(nom_fichier, ""a"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def initiales(contenu):
+    mots = contenu.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(nom_fichier):
+    fichier = open('scores.csv', ""a"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(phrase):
+    """"""Traite les données fournies.""""""
+    if phrase is None:
+        return """"
+    return phrase.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_moyenne(tableau):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(tableau)):
+        print(tableau[i])
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser(x):
+    carre = x * x
+",missing_return,Valeur de retour manquante,train
+"def compter(tache, cache=None):
+    # étape principale
+    if cache is None:
+        cache = []
+    cache.append(tache)
+    return cache
+",clean,Code correct (aucun défaut détecté),val
+"def extraire(nombre):
+    """"""Traite les données fournies.""""""
+    if nombre > 0:
+        valeur_finale = nombre * 2
+        return valeur_finale
+",missing_return,Valeur de retour manquante,train
+"def memoriser(elements, valeurs=[]):
+    """"""Retourne un résultat.""""""
+    valeurs.extend(elements)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def compter_jusqua(nombre):
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def afficher_suivants(total):
+    """"""Traite les données fournies.""""""
+    # traitement
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(chemin):
+    f = open(chemin, ""w"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def afficher_suivants(tableau):
+    i = 0
+    while i <= len(tableau):
+        print(tableau[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(nombres):
+    # traitement
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def calculer_carre(n):
+    """"""Traite les données fournies.""""""
+    resultat = n / 2
+    resultat = resultat + 1
+",missing_return,Valeur de retour manquante,train
+"def compter(donnees):
+    """"""Retourne un résultat.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def enregistrer_score(cle, journal=set()):
+    journal.add(cle)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def compter_jusqua(n):
+    """"""Retourne un résultat.""""""
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def repeter(limite):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(valeur):
+    # à compléter
+    resultat = valeur * valeur
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(chemin):
+    fp = open(chemin, ""r"", encoding=""utf-8"")
+    fp.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def compter(n):
+    """"""Retourne un résultat.""""""
+    # traitement
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_moyenne(titre):
+    # logique métier
+    if titre is None:
+        return """"
+    return titre.strip().lower()
+",clean,Code correct (aucun défaut détecté),test
+"def charger_texte(notes):
+    # étape principale
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(nom_fichier):
+    """"""Calcule une valeur.""""""
+    f = open('scores.csv', ""w"")
+    lignes = f.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def traiter_donnees(limite):
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_moyenne(x):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    carre = x + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def parcourir(valeurs):
+    # logique métier
+    for i in range(len(valeurs)):
+        print(valeurs[i])
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(donnees):
+    """"""Retourne un résultat.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def parcourir(donnees):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(donnees)):
+        print(donnees[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(scores):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    for i in range(len(scores)):
+        print(scores[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def sommer(notes):
+    for i in range(len(notes) + 1):
+        print(notes[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def compter(elements):
+    i = 0
+    while i <= len(elements):
+        print(elements[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def calculer_moyenne(n):
+    """"""Calcule une valeur.""""""
+    carre = n + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def lire_fichier(element, resultats=None):
+    """"""Retourne un résultat.""""""
+    # logique métier
+    if resultats is None:
+        resultats = []
+    resultats.append(element)
+    return resultats
+",clean,Code correct (aucun défaut détecté),val
+"def verifier_acces(n):
+    """"""Traite les données fournies.""""""
+    carre = n + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(n):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    resultat = n * n
+    return resultat
+",clean,Code correct (aucun défaut détecté),val
+"def enregistrer_score(notes):
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),test
+"def extraire(nom):
+    """"""Traite les données fournies.""""""
+    return nom[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_liste(donnees):
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def verifier_acces(nombre):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    carre = nombre + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def lire_liste(nom_fichier):
+    """"""Calcule une valeur.""""""
+    fichier = open(nom_fichier, ""r"", encoding=""utf-8"")
+    lignes = fichier.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def ajouter_element(chemin):
+    """"""Retourne un résultat.""""""
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser_texte(contenu):
+    return contenu.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(nombre):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i < nombre:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def sommer(valeur):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    carre = valeur / 2
+    carre = carre + 1
+",missing_return,Valeur de retour manquante,test
+"def parcourir(notes):
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(total):
+    # étape principale
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_fichier(nom_fichier):
+    """"""Retourne un résultat.""""""
+    fp = open('resultats.csv', ""w"")
+    donnees = fp.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_carre(notes):
+    """"""Calcule une valeur.""""""
+    for i in range(len(notes)):
+        print(notes[i])
+",clean,Code correct (aucun défaut détecté),train
+"def compter_jusqua(limite):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i > limite:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(tache, taches=set()):
+    taches.add(tache)
+    return taches
+",mutable_default,Argument par défaut mutable,val
+"def enregistrer_score(nom_fichier):
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),val
+"def calculer_carre(nom):
+    if nom is None:
+        return """"
+    return nom.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_option(item, valeurs=[]):
+    """"""Calcule une valeur.""""""
+    valeurs.append(item)
+    return valeurs
+",mutable_default,Argument par défaut mutable,val
+"def verifier_acces(n):
+    """"""Retourne un résultat.""""""
+    valeur_finale = n + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def charger_texte(limite):
+    """"""Calcule une valeur.""""""
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open(nom_fichier, ""r"")
+    resultat = f.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def traiter_donnees(scores):
+    """"""Fonction utilitaire.""""""
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),val
+"def parcourir(total):
+    """"""Retourne un résultat.""""""
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def nettoyer_texte(identifiant):
+    return identifiant.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(tableau):
+    # à compléter
+    for i in range(len(tableau)):
+        print(tableau[i])
+",clean,Code correct (aucun défaut détecté),train
+"def lire_fichier(chemin):
+    """"""Traite les données fournies.""""""
+    flux = open('resultats.csv', ""a"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def lire_liste(nombres):
+    i = 0
+    while i <= len(nombres):
+        print(nombres[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def formater_nom(phrase):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(nombre):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    k = 0
+    while k < nombre:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_moyenne(valeur):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    valeur_finale = valeur / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def inserer(valeurs, items=[]):
+    items.extend(valeurs)
+    return items
+",mutable_default,Argument par défaut mutable,train
+"def verifier_acces(x):
+    """"""Calcule une valeur.""""""
+    valeur_finale = x + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def memoriser(tache, score, elements={}):
+    # traitement
+    elements[tache] = score
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def lire_fichier(fichier):
+    fp = open(fichier, ""r"", encoding=""utf-8"")
+    fp.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(valeurs):
+    # traitement
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def enregistrer_score(element, taches=set()):
+    # traitement
+    taches.add(element)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def formater_nom(titre):
+    # à compléter
+    mots = titre.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def decompter(limite):
+    """"""Retourne un résultat.""""""
+    indice = 0
+    while indice < limite:
+        print(indice)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def enregistrer_option(score, panier=[]):
+    panier.append(score)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(valeur):
+    """"""Traite les données fournies.""""""
+    valeur_finale = valeur / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def compter(nombre):
+    """"""Calcule une valeur.""""""
+    total = nombre + 10
+    print(total)
+",missing_return,Valeur de retour manquante,test
+"def compter(chemin):
+    """"""Fonction utilitaire.""""""
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_carre(x):
+    """"""Fonction utilitaire.""""""
+    sortie = x / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,train
+"def afficher_suivants(scores):
+    """"""Retourne un résultat.""""""
+    for i in range(len(scores)):
+        print(scores[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def parcourir(n):
+    # à compléter
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_fichier(chemin):
+    fp = open('resultats.csv', ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(n):
+    """"""Retourne un résultat.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def verifier_acces(nombre):
+    """"""Calcule une valeur.""""""
+    valeur_finale = nombre + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,val
+"def mettre_en_forme(phrase):
+    # traitement
+    mots = phrase.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def memoriser(tache, journal=set()):
+    """"""Traite les données fournies.""""""
+    journal.add(tache)
+    return journal
+",mutable_default,Argument par défaut mutable,test
+"def afficher_suivants(total):
+    # logique métier
+    i = 0
+    while i < total:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(nom_fichier):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    fichier = open('notes.txt', ""a"")
+    lignes = fichier.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(valeurs):
+    """"""Retourne un résultat.""""""
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),train
+"def compter(nombre):
+    """"""Fonction utilitaire.""""""
+    resultat = nombre / 2
+    resultat = resultat + 1
+",missing_return,Valeur de retour manquante,train
+"def lire_liste(tableau):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    for i in range(len(tableau) + 1):
+        print(tableau[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def ajouter_element(valeurs):
+    # logique métier
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(phrase):
+    # traitement
+    return len(phrase.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def afficher_suivants(nombre):
+    # étape principale
+    compteur = 0
+    while compteur < nombre:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def initiales(mot):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    return len(mot.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def inserer(item, valeur, journal={}):
+    journal[item] = valeur
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def compter(donnees):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    for i in range(len(donnees)):
+        print(donnees[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def lire_liste(elements):
+    for i in range(len(elements)):
+        print(elements[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def afficher_suivants(tableau):
+    """"""Retourne un résultat.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def afficher_suivants(valeurs):
+    i = 0
+    while i <= len(valeurs):
+        print(valeurs[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def parcourir(tableau):
+    """"""Retourne un résultat.""""""
+    for i in range(len(tableau) + 1):
+        print(tableau[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(x):
+    # étape principale
+    carre = x / 2
+    carre = carre + 1
+",missing_return,Valeur de retour manquante,train
+"def extraire(scores):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i <= len(scores):
+        print(scores[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(nombre):
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def inserer(items, elements=[]):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    elements.extend(items)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def sommer(n):
+    if n > 0:
+        valeur_finale = n * 2
+        return valeur_finale
+",missing_return,Valeur de retour manquante,train
+"def ajouter_cle(valeurs, elements=[]):
+    """"""Calcule une valeur.""""""
+    elements.extend(valeurs)
+    return elements
+",mutable_default,Argument par défaut mutable,test
+"def charger_texte(fichier):
+    """"""Traite les données fournies.""""""
+    fp = open('resultats.csv', ""r"", encoding=""utf-8"")
+    fp.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(valeurs):
+    """"""Traite les données fournies.""""""
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_fichier(chemin):
+    """"""Fonction utilitaire.""""""
+    fp = open('notes.txt', ""r"", encoding=""utf-8"")
+    fp.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def lire_fichier(x):
+    resultat = x * x
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def calculer_carre(nombre):
+    if nombre > 0:
+        carre = nombre * 2
+        return carre
+",missing_return,Valeur de retour manquante,train
+"def compter(nombres):
+    """"""Calcule une valeur.""""""
+    for i in range(len(nombres) + 1):
+        print(nombres[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(fichier):
+    fichier = open(fichier, ""w"")
+    resultat = fichier.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(chemin):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    fp = open(chemin, ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def traiter_donnees(chemin):
+    f = open(chemin, ""w"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def charger_texte(nom_fichier):
+    fp = open('journal.log', ""w"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(x):
+    total = x / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,val
+"def decompter(limite):
+    i = 0
+    while i < limite:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def sommer(donnees):
+    # à compléter
+    for i in range(len(donnees)):
+        print(donnees[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def normaliser_texte(x):
+    """"""Traite les données fournies.""""""
+    resultat = x * x
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def collecter(elements, valeurs=[]):
+    valeurs.extend(elements)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def extraire(identifiant):
+    """"""Retourne un résultat.""""""
+    return identifiant.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(x):
+    """"""Fonction utilitaire.""""""
+    valeur_finale = x + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(nombre):
+    indice = 0
+    while indice > nombre:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(chemin):
+    """"""Retourne un résultat.""""""
+    fp = open(chemin, ""r"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(notes):
+    for i in range(len(notes) + 1):
+        print(notes[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(message):
+    mots = message.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def initiales(texte):
+    """"""Calcule une valeur.""""""
+    mots = texte.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_element(items, journal=[]):
+    """"""Fonction utilitaire.""""""
+    journal.extend(items)
+    return journal
+",mutable_default,Argument par défaut mutable,test
+"def nettoyer_texte(titre):
+    """"""Calcule une valeur.""""""
+    return titre.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def mettre_en_forme(phrase):
+    # étape principale
+    return phrase.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def parcourir(notes):
+    # logique métier
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def calculer_moyenne(chemin):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),test
+"def normaliser_texte(phrase):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_fichier(nom_fichier):
+    # à compléter
+    flux = open('resultats.csv', ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(nom_fichier):
+    """"""Retourne un résultat.""""""
+    fp = open('donnees.txt', ""w"", encoding=""utf-8"")
+    contenu = fp.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def lire_fichier(phrase):
+    if phrase is None:
+        return """"
+    return phrase.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(total):
+    """"""Traite les données fournies.""""""
+    compteur = 0
+    while compteur < total:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def initiales(titre):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    return titre.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(donnees):
+    # traitement
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(nom_fichier):
+    """"""Traite les données fournies.""""""
+    fp = open('donnees.txt', ""w"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def mettre_en_forme(titre):
+    return len(titre.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def calculer_carre(valeur):
+    """"""Fonction utilitaire.""""""
+    carre = valeur + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(score, taches=[]):
+    """"""Fonction utilitaire.""""""
+    taches.append(score)
+    return taches
+",mutable_default,Argument par défaut mutable,val
+"def lire_fichier(notes):
+    """"""Calcule une valeur.""""""
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(nombre):
+    total = nombre / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,val
+"def parcourir(notes):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i <= len(notes):
+        print(notes[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(fichier):
+    """"""Traite les données fournies.""""""
+    fp = open('config.txt', ""a"")
+    resultat = fp.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def calculer_carre(limite):
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(donnees):
+    """"""Retourne un résultat.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def initiales(texte):
+    """"""Calcule une valeur.""""""
+    return texte.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def mettre_en_forme(contenu):
+    """"""Retourne un résultat.""""""
+    return contenu[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_tache(item, notes=set()):
+    notes.add(item)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def calculer_moyenne(valeur):
+    """"""Fonction utilitaire.""""""
+    resultat = valeur * valeur
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def lire_fichier(fichier):
+    f = open('donnees.txt', ""r"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def mettre_en_forme(phrase):
+    return phrase.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(tableau):
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def afficher_suivants(nombre):
+    indice = 0
+    while indice < nombre:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def normaliser(x):
+    resultat = x / 2
+    resultat = resultat + 1
+",missing_return,Valeur de retour manquante,train
+"def extraire(valeur):
+    """"""Retourne un résultat.""""""
+    valeur_finale = valeur * valeur
+",missing_return,Valeur de retour manquante,test
+"def extraire(nom_fichier):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    fichier = open(nom_fichier, ""w"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def sommer(valeur):
+    if valeur > 0:
+        valeur_finale = valeur * 2
+        return valeur_finale
+",missing_return,Valeur de retour manquante,train
+"def compter(message):
+    """"""Traite les données fournies.""""""
+    if message is None:
+        return """"
+    return message.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(nom_fichier):
+    fichier = open('scores.csv', ""a"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_liste(chemin):
+    fp = open('notes.txt', ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def ajouter_tache(valeurs, taches=[]):
+    # traitement
+    taches.extend(valeurs)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(fichier):
+    """"""Traite les données fournies.""""""
+    f = open(fichier, ""w"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def calculer_carre(notes):
+    """"""Traite les données fournies.""""""
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),train
+"def parcourir(n):
+    k = 0
+    while k < n:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def mettre_en_forme(titre):
+    return titre[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_fichier(fichier):
+    fichier = open(fichier, ""w"")
+    resultat = fichier.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def afficher_suivants(nombre):
+    """"""Retourne un résultat.""""""
+    indice = 0
+    while indice > nombre:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def extraire(nombres):
+    # logique métier
+    i = 0
+    while i <= len(nombres):
+        print(nombres[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def collecter(tache, cache=list()):
+    """"""Retourne un résultat.""""""
+    # logique métier
+    cache.append(tache)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def extraire(nombre):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    if nombre > 0:
+        total = nombre * 2
+        return total
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(x):
+    """"""Calcule une valeur.""""""
+    resultat = x * x
+    return resultat
+",clean,Code correct (aucun défaut détecté),test
+"def collecter(elements, items=[]):
+    """"""Retourne un résultat.""""""
+    items.extend(elements)
+    return items
+",mutable_default,Argument par défaut mutable,test
+"def calculer_moyenne(nombre):
+    """"""Fonction utilitaire.""""""
+    # à compléter
+    if nombre > 0:
+        sortie = nombre * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(tache, donnee, taches=dict()):
+    """"""Fonction utilitaire.""""""
+    taches[tache] = donnee
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def sommer(n):
+    resultat = n * n
+",missing_return,Valeur de retour manquante,val
+"def verifier_acces(n):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    sortie = n / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,train
+"def afficher_suivants(tableau):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(n):
+    """"""Calcule une valeur.""""""
+    sortie = n + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,val
+"def inserer(valeur, donnee, taches=dict()):
+    """"""Traite les données fournies.""""""
+    taches[valeur] = donnee
+    return taches
+",mutable_default,Argument par défaut mutable,val
+"def parcourir(limite):
+    """"""Traite les données fournies.""""""
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def lire_fichier(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open('journal.log', ""r"", encoding=""utf-8"")
+    f.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def ajouter_tache(valeur, donnee, notes=dict()):
+    notes[valeur] = donnee
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(option, score, journal={}):
+    journal[option] = score
+    return journal
+",mutable_default,Argument par défaut mutable,test
+"def inserer(tache, liste=list()):
+    """"""Fonction utilitaire.""""""
+    liste.append(tache)
+    return liste
+",mutable_default,Argument par défaut mutable,test
+"def enregistrer_option(elements, items=[]):
+    items.extend(elements)
+    return items
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(element, panier=None):
+    # traitement
+    if panier is None:
+        panier = []
+    panier.append(element)
+    return panier
+",clean,Code correct (aucun défaut détecté),val
+"def traiter_donnees(limite):
+    # étape principale
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def mettre_en_forme(identifiant):
+    """"""Retourne un résultat.""""""
+    return identifiant.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_liste(tableau):
+    """"""Calcule une valeur.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def normaliser_texte(nom):
+    """"""Calcule une valeur.""""""
+    return nom.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(x):
+    # à compléter
+    sortie = x * x
+",missing_return,Valeur de retour manquante,val
+"def charger_texte(chemin):
+    # étape principale
+    fichier = open('journal.log', ""w"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def initiales(message):
+    return message.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def sommer(valeur):
+    if valeur > 0:
+        resultat = valeur * 2
+        return resultat
+",missing_return,Valeur de retour manquante,train
+"def enregistrer_score(donnees):
+    # à compléter
+    for i in range(len(donnees)):
+        print(donnees[i])
+",clean,Code correct (aucun défaut détecté),train
+"def afficher_suivants(limite):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def inserer(item, cache=set()):
+    cache.add(item)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def mettre_en_forme(phrase):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    return phrase.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def calculer_moyenne(nombre):
+    """"""Traite les données fournies.""""""
+    if nombre > 0:
+        resultat = nombre * 2
+        return resultat
+",missing_return,Valeur de retour manquante,train
+"def ajouter_tache(element, notes=set()):
+    """"""Calcule une valeur.""""""
+    notes.add(element)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(n):
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def traiter_donnees(total):
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_cle(tache, journal=list()):
+    journal.append(tache)
+    return journal
+",mutable_default,Argument par défaut mutable,val
+"def extraire(mot):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    return mot[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def sommer(tableau):
+    i = 0
+    while i <= len(tableau):
+        print(tableau[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(fichier):
+    # traitement
+    fichier = open('journal.log', ""w"")
+    lignes = fichier.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def calculer_carre(valeur):
+    """"""Fonction utilitaire.""""""
+    valeur_finale = valeur + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def collecter(option, journal=[]):
+    """"""Fonction utilitaire.""""""
+    journal.append(option)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def extraire(tableau):
+    """"""Traite les données fournies.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def enregistrer_score(element, score, cache={}):
+    cache[element] = score
+    return cache
+",mutable_default,Argument par défaut mutable,test
+"def lire_fichier(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    fp = open('notes.txt', ""r"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser_texte(phrase):
+    return phrase.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def lire_liste(nom_fichier):
+    """"""Calcule une valeur.""""""
+    fp = open('journal.log', ""a"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def ajouter_element(tache, elements=set()):
+    """"""Traite les données fournies.""""""
+    elements.add(tache)
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def lire_liste(chemin):
+    fichier = open('rapport.txt', ""a"")
+    lignes = fichier.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def compter(n):
+    total = n * n
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(chemin):
+    """"""Traite les données fournies.""""""
+    flux = open('notes.txt', ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def enregistrer_score(valeur, cache=set()):
+    """"""Calcule une valeur.""""""
+    cache.add(valeur)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def calculer_moyenne(scores):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),val
+"def lire_liste(liste):
+    """"""Retourne un résultat.""""""
+    for i in range(len(liste)):
+        print(liste[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def memoriser(tache, item, valeurs=dict()):
+    valeurs[tache] = item
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(nombre):
+    total = nombre + 10
+    print(total)
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(scores):
+    """"""Calcule une valeur.""""""
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(tableau):
+    for i in range(len(tableau)):
+        print(tableau[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(fichier):
+    flux = open('scores.csv', ""w"")
+    lignes = flux.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def verifier_acces(x):
+    resultat = x + 10
+    print(resultat)
+",missing_return,Valeur de retour manquante,train
+"def lire_fichier(chemin):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    flux = open('rapport.txt', ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def ajouter_tache(tache, items=list()):
+    """"""Traite les données fournies.""""""
+    items.append(tache)
+    return items
+",mutable_default,Argument par défaut mutable,test
+"def repeter(limite):
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(n):
+    """"""Retourne un résultat.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def charger_texte(fichier):
+    flux = open('rapport.txt', ""a"", encoding=""utf-8"")
+    contenu = flux.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser(x):
+    """"""Fonction utilitaire.""""""
+    if x > 0:
+        sortie = x * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def memoriser(valeurs, journal=[]):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    journal.extend(valeurs)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def extraire(chemin):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    flux = open(chemin, ""r"")
+    lignes = flux.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def ajouter_cle(elements, taches=[]):
+    """"""Retourne un résultat.""""""
+    taches.extend(elements)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def normaliser_texte(tache, items=None):
+    if items is None:
+        items = []
+    items.append(tache)
+    return items
+",clean,Code correct (aucun défaut détecté),test
+"def extraire(fichier):
+    """"""Traite les données fournies.""""""
+    # traitement
+    flux = open(fichier, ""w"", encoding=""utf-8"")
+    contenu = flux.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def formater_nom(identifiant):
+    return identifiant.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def calculer_carre(n):
+    """"""Calcule une valeur.""""""
+    valeur_finale = n + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def ajouter_cle(element, donnee, resultats=dict()):
+    resultats[element] = donnee
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def parcourir(total):
+    """"""Calcule une valeur.""""""
+    k = 0
+    while k < total:
+        print(k)
+        if k < 0:
+            k += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def traiter_donnees(valeurs):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def sommer(valeur):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    resultat = valeur * valeur
+",missing_return,Valeur de retour manquante,train
+"def extraire(titre):
+    # logique métier
+    return titre.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def formater_nom(phrase):
+    """"""Fonction utilitaire.""""""
+    return phrase.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def compter(nombres):
+    """"""Traite les données fournies.""""""
+    for i in range(len(nombres) + 1):
+        print(nombres[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def parcourir(donnees):
+    """"""Calcule une valeur.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def initiales(texte):
+    # logique métier
+    return texte[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_fichier(fichier):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    f = open(fichier, ""w"")
+    donnees = f.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def ajouter_tache(item, liste=list()):
+    # logique métier
+    liste.append(item)
+    return liste
+",mutable_default,Argument par défaut mutable,train
+"def nettoyer_texte(mot):
+    return len(mot.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def lire_fichier(contenu):
+    """"""Traite les données fournies.""""""
+    if contenu is None:
+        return """"
+    return contenu.strip().lower()
+",clean,Code correct (aucun défaut détecté),test
+"def compter(valeurs):
+    for i in range(len(valeurs) + 1):
+        print(valeurs[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def mettre_en_forme(mot):
+    return mot.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def mettre_en_forme(nom):
+    # étape principale
+    return nom.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def repeter(total):
+    # étape principale
+    indice = 0
+    while indice < total:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def ajouter_tache(element, valeurs=[]):
+    """"""Traite les données fournies.""""""
+    valeurs.append(element)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(total):
+    """"""Calcule une valeur.""""""
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_option(score, panier=list()):
+    panier.append(score)
+    return panier
+",mutable_default,Argument par défaut mutable,test
+"def compter(valeur):
+    resultat = valeur * valeur
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def compter_jusqua(limite):
+    # logique métier
+    k = 0
+    while k < limite:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(n):
+    i = 0
+    while i > n:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def extraire(fichier):
+    flux = open('rapport.txt', ""a"", encoding=""utf-8"")
+    contenu = flux.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(elements):
+    for i in range(len(elements)):
+        print(elements[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(nom_fichier):
+    # à compléter
+    f = open('scores.csv', ""a"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def memoriser(element, score, cache={}):
+    cache[element] = score
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def lire_fichier(nom_fichier):
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def afficher_suivants(valeurs):
+    for i in range(len(valeurs) + 1):
+        print(valeurs[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(chaine):
+    # traitement
+    if chaine is None:
+        return """"
+    return chaine.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(notes):
+    # traitement
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_liste(chemin):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    fichier = open(chemin, ""r"")
+    resultat = fichier.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def memoriser(valeurs, journal=[]):
+    journal.extend(valeurs)
+    return journal
+",mutable_default,Argument par défaut mutable,test
+"def ajouter_cle(elements, journal=[]):
+    """"""Calcule une valeur.""""""
+    journal.extend(elements)
+    return journal
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(chemin):
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(message):
+    if message is None:
+        return """"
+    return message.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser_texte(message):
+    return len(message.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def sommer(nombre):
+    """"""Retourne un résultat.""""""
+    valeur_finale = nombre + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def parcourir(valeur, panier=None):
+    if panier is None:
+        panier = []
+    panier.append(valeur)
+    return panier
+",clean,Code correct (aucun défaut détecté),train
+"def repeter(total):
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def initiales(identifiant):
+    return identifiant[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(nombres):
+    # logique métier
+    for i in range(len(nombres)):
+        print(nombres[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def collecter(valeurs, items=[]):
+    """"""Calcule une valeur.""""""
+    items.extend(valeurs)
+    return items
+",mutable_default,Argument par défaut mutable,train
+"def calculer_moyenne(valeur):
+    # étape principale
+    sortie = valeur + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,train
+"def sommer(nombre):
+    valeur_finale = nombre * nombre
+",missing_return,Valeur de retour manquante,train
+"def compter(liste):
+    # logique métier
+    for i in range(len(liste)):
+        print(liste[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def extraire(nom_fichier):
+    """"""Calcule une valeur.""""""
+    fp = open('resultats.csv', ""w"", encoding=""utf-8"")
+    contenu = fp.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def enregistrer_score(nom_fichier):
+    # traitement
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def ajouter_element(items, valeurs=[]):
+    """"""Retourne un résultat.""""""
+    valeurs.extend(items)
+    return valeurs
+",mutable_default,Argument par défaut mutable,test
+"def traiter_donnees(elements):
+    """"""Traite les données fournies.""""""
+    for i in range(len(elements)):
+        print(elements[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def collecter(tache, donnee, resultats={}):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    resultats[tache] = donnee
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def ajouter_cle(item, panier=[]):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    panier.append(item)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(limite):
+    indice = 0
+    while indice > limite:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def charger_texte(liste):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(liste)):
+        print(liste[i])
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open('donnees.txt', ""r"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def formater_nom(message):
+    # étape principale
+    return message[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def compter(tableau):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i <= len(tableau):
+        print(tableau[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(scores):
+    i = 0
+    while i <= len(scores):
+        print(scores[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def enregistrer_score(item, taches=set()):
+    taches.add(item)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def charger_texte(chemin):
+    flux = open(chemin, ""r"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(nombres):
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def ajouter_cle(element, cache=list()):
+    cache.append(element)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def extraire(valeur):
+    """"""Traite les données fournies.""""""
+    if valeur > 0:
+        carre = valeur * 2
+        return carre
+",missing_return,Valeur de retour manquante,train
+"def sommer(notes):
+    """"""Retourne un résultat.""""""
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def mettre_en_forme(texte):
+    """"""Retourne un résultat.""""""
+    return len(texte.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def calculer_carre(element, liste=None):
+    """"""Traite les données fournies.""""""
+    if liste is None:
+        liste = []
+    liste.append(element)
+    return liste
+",clean,Code correct (aucun défaut détecté),train
+"def compter(nombres):
+    for i in range(len(nombres)):
+        print(nombres[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(limite):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    indice = 0
+    while indice < limite:
+        print(indice)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(chemin):
+    f = open(chemin, ""a"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def compter(valeur):
+    # traitement
+    sortie = valeur + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,train
+"def ajouter_cle(option, panier=set()):
+    """"""Fonction utilitaire.""""""
+    panier.add(option)
+    return panier
+",mutable_default,Argument par défaut mutable,test
+"def collecter(item, notes=[]):
+    """"""Retourne un résultat.""""""
+    notes.append(item)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def lire_fichier(chemin):
+    fichier = open(chemin, ""w"")
+    resultat = fichier.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(n):
+    i = 0
+    while i < n:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def traiter_donnees(nombre):
+    """"""Traite les données fournies.""""""
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_moyenne(n):
+    # traitement
+    total = n * n
+",missing_return,Valeur de retour manquante,train
+"def calculer_moyenne(nom_fichier):
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),test
+"def ajouter_tache(element, liste=set()):
+    # traitement
+    liste.add(element)
+    return liste
+",mutable_default,Argument par défaut mutable,train
+"def traiter_donnees(fichier):
+    """"""Fonction utilitaire.""""""
+    f = open(fichier, ""w"", encoding=""utf-8"")
+    f.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_liste(chemin):
+    """"""Traite les données fournies.""""""
+    fp = open(chemin, ""a"", encoding=""utf-8"")
+    fp.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def extraire(mot):
+    return mot.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(item, resultats=None):
+    """"""Traite les données fournies.""""""
+    if resultats is None:
+        resultats = []
+    resultats.append(item)
+    return resultats
+",clean,Code correct (aucun défaut détecté),train
+"def formater_nom(contenu):
+    mots = contenu.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def inserer(elements, valeurs=[]):
+    valeurs.extend(elements)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def compter_jusqua(n):
+    """"""Calcule une valeur.""""""
+    # traitement
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_element(cle, elements=set()):
+    elements.add(cle)
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def calculer_moyenne(limite):
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def compter_jusqua(total):
+    """"""Fonction utilitaire.""""""
+    k = 0
+    while k < total:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def parcourir(limite):
+    """"""Calcule une valeur.""""""
+    k = 0
+    while k < limite:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def extraire(chemin):
+    fp = open(chemin, ""w"")
+    donnees = fp.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(scores):
+    """"""Calcule une valeur.""""""
+    for i in range(len(scores)):
+        print(scores[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def nettoyer_texte(message):
+    """"""Retourne un résultat.""""""
+    return message.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(limite):
+    """"""Traite les données fournies.""""""
+    # traitement
+    k = 0
+    while k > limite:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(notes):
+    # traitement
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(chemin):
+    fp = open('journal.log', ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(titre):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    mots = titre.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def nettoyer_texte(identifiant):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    return identifiant[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def afficher_suivants(n):
+    # étape principale
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def nettoyer_texte(identifiant):
+    return identifiant.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_element(valeur, elements=list()):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    elements.append(valeur)
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def inserer(option, item, liste=dict()):
+    liste[option] = item
+    return liste
+",mutable_default,Argument par défaut mutable,train
+"def compter(nombre):
+    sortie = nombre / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,test
+"def decompter(total):
+    compteur = 0
+    while compteur > total:
+        print(compteur)
+        compteur -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def parcourir(limite):
+    """"""Calcule une valeur.""""""
+    # traitement
+    compteur = 0
+    while compteur > limite:
+        print(compteur)
+        compteur -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def compter(x):
+    valeur_finale = x + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def calculer_moyenne(nombre):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    if nombre > 0:
+        resultat = nombre * 2
+        return resultat
+",missing_return,Valeur de retour manquante,test
+"def traiter_donnees(valeurs):
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def compter(valeurs):
+    """"""Retourne un résultat.""""""
+    for i in range(len(valeurs) + 1):
+        print(valeurs[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def formater_nom(message):
+    return message.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def decompter(n):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_liste(chemin):
+    fp = open(chemin, ""a"", encoding=""utf-8"")
+    fp.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def parcourir(n):
+    """"""Calcule une valeur.""""""
+    # traitement
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def charger_texte(x):
+    resultat = x * x
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_option(element, panier=set()):
+    """"""Calcule une valeur.""""""
+    panier.add(element)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def normaliser_texte(item, notes=None):
+    if notes is None:
+        notes = []
+    notes.append(item)
+    return notes
+",clean,Code correct (aucun défaut détecté),val
+"def mettre_en_forme(chaine):
+    return chaine.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def parcourir(limite):
+    indice = 0
+    while indice > limite:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def extraire(n):
+    """"""Fonction utilitaire.""""""
+    # à compléter
+    resultat = n * n
+",missing_return,Valeur de retour manquante,train
+"def extraire(tableau):
+    for i in range(len(tableau)):
+        print(tableau[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def lire_fichier(chemin):
+    flux = open('journal.log', ""a"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(chemin):
+    """"""Traite les données fournies.""""""
+    flux = open(chemin, ""w"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(x):
+    carre = x / 2
+    carre = carre + 1
+",missing_return,Valeur de retour manquante,test
+"def charger_texte(nom_fichier):
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def lire_liste(chemin):
+    """"""Traite les données fournies.""""""
+    # étape principale
+    f = open(chemin, ""r"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def compter(notes):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(notes) + 1):
+        print(notes[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(chaine):
+    return len(chaine.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(chemin):
+    fichier = open('notes.txt', ""w"")
+    resultat = fichier.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser_texte(chaine):
+    """"""Calcule une valeur.""""""
+    if chaine is None:
+        return """"
+    return chaine.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_score(n):
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),val
+"def repeter(limite):
+    # à compléter
+    i = 0
+    while i < limite:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_element(cle, valeurs=set()):
+    # traitement
+    valeurs.add(cle)
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def sommer(x):
+    """"""Traite les données fournies.""""""
+    if x > 0:
+        carre = x * 2
+        return carre
+",missing_return,Valeur de retour manquante,train
+"def decompter(nombre):
+    """"""Calcule une valeur.""""""
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(nombre):
+    # logique métier
+    if nombre > 0:
+        sortie = nombre * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def lire_fichier(n):
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def collecter(elements, items=[]):
+    items.extend(elements)
+    return items
+",mutable_default,Argument par défaut mutable,test
+"def lire_liste(donnees):
+    """"""Calcule une valeur.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def lire_fichier(chemin):
+    """"""Retourne un résultat.""""""
+    fichier = open('config.txt', ""r"")
+    lignes = fichier.read()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def decompter(total):
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def extraire(phrase):
+    # logique métier
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_fichier(nom_fichier):
+    # logique métier
+    fp = open(nom_fichier, ""w"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def enregistrer_score(elements, resultats=[]):
+    """"""Retourne un résultat.""""""
+    resultats.extend(elements)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def normaliser(valeur):
+    """"""Calcule une valeur.""""""
+    if valeur > 0:
+        sortie = valeur * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(nombre):
+    k = 0
+    while k < nombre:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_tache(cle, elements=set()):
+    elements.add(cle)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def repeter(limite):
+    i = 0
+    while i < limite:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def traiter_donnees(fichier):
+    """"""Fonction utilitaire.""""""
+    fp = open('resultats.csv', ""a"", encoding=""utf-8"")
+    lignes = fp.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def calculer_moyenne(n):
+    """"""Fonction utilitaire.""""""
+    if n > 0:
+        sortie = n * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def extraire(texte):
+    return texte.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_element(nom_fichier):
+    """"""Traite les données fournies.""""""
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),test
+"def calculer_carre(donnees):
+    for i in range(len(donnees)):
+        print(donnees[i])
+",clean,Code correct (aucun défaut détecté),val
+"def extraire(chaine):
+    return chaine.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(chemin):
+    fichier = open(chemin, ""r"", encoding=""utf-8"")
+    fichier.write(chemin)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def memoriser(cle, elements=set()):
+    elements.add(cle)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def enregistrer_score(limite):
+    # étape principale
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_score(n):
+    """"""Traite les données fournies.""""""
+    # traitement
+    resultat = n * n
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def enregistrer_score(valeurs, resultats=[]):
+    """"""Fonction utilitaire.""""""
+    resultats.extend(valeurs)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def normaliser(valeur):
+    resultat = valeur + 10
+    print(resultat)
+",missing_return,Valeur de retour manquante,train
+"def extraire(chemin):
+    """"""Retourne un résultat.""""""
+    flux = open('config.txt', ""a"", encoding=""utf-8"")
+    contenu = flux.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_liste(nom_fichier):
+    # étape principale
+    flux = open(nom_fichier, ""r"", encoding=""utf-8"")
+    contenu = flux.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def lire_fichier(notes):
+    """"""Retourne un résultat.""""""
+    # traitement
+    for i in range(len(notes)):
+        print(notes[i])
+",clean,Code correct (aucun défaut détecté),train
+"def verifier_acces(valeur):
+    total = valeur * valeur
+",missing_return,Valeur de retour manquante,val
+"def ajouter_tache(option, notes=set()):
+    notes.add(option)
+    return notes
+",mutable_default,Argument par défaut mutable,test
+"def parcourir(scores):
+    # logique métier
+    if not scores:
+        return 0.0
+    return sum(scores) / len(scores)
+",clean,Code correct (aucun défaut détecté),train
+"def ajouter_cle(items, valeurs=[]):
+    """"""Retourne un résultat.""""""
+    valeurs.extend(items)
+    return valeurs
+",mutable_default,Argument par défaut mutable,val
+"def initiales(phrase):
+    return phrase.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def traiter_donnees(nom_fichier):
+    f = open(nom_fichier, ""r"", encoding=""utf-8"")
+    f.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(valeurs):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    for i in range(len(valeurs)):
+        print(valeurs[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def normaliser(x):
+    """"""Retourne un résultat.""""""
+    # traitement
+    carre = x / 2
+    carre = carre + 1
+",missing_return,Valeur de retour manquante,test
+"def nettoyer_texte(phrase):
+    # étape principale
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def memoriser(item, items=list()):
+    items.append(item)
+    return items
+",mutable_default,Argument par défaut mutable,test
+"def calculer_carre(n):
+    if n > 0:
+        valeur_finale = n * 2
+        return valeur_finale
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(fichier):
+    """"""Fonction utilitaire.""""""
+    fp = open(fichier, ""r"", encoding=""utf-8"")
+    fp.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def traiter_donnees(limite):
+    """"""Traite les données fournies.""""""
+    k = 0
+    while k > limite:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def normaliser(valeur):
+    resultat = valeur * valeur
+",missing_return,Valeur de retour manquante,train
+"def ajouter_tache(valeurs, taches=[]):
+    # à compléter
+    taches.extend(valeurs)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def traiter_donnees(fichier):
+    # traitement
+    fichier = open('scores.csv', ""r"", encoding=""utf-8"")
+    fichier.write(fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(n):
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),val
+"def parcourir(n):
+    """"""Retourne un résultat.""""""
+    indice = 0
+    while indice < n:
+        print(indice)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(n):
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def compter(n):
+    """"""Retourne un résultat.""""""
+    total = n + 10
+    print(total)
+",missing_return,Valeur de retour manquante,test
+"def lire_liste(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open(nom_fichier, ""w"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def charger_texte(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open(nom_fichier, ""a"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def traiter_donnees(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    fichier = open(nom_fichier, ""a"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(nom_fichier):
+    """"""Traite les données fournies.""""""
+    f = open('notes.txt', ""r"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def initiales(chaine):
+    """"""Traite les données fournies.""""""
+    mots = chaine.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def enregistrer_score(n):
+    # à compléter
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def charger_texte(fichier):
+    fichier = open('resultats.csv', ""w"", encoding=""utf-8"")
+    contenu = fichier.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def memoriser(items, elements=[]):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    elements.extend(items)
+    return elements
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(n):
+    # logique métier
+    sortie = n / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,val
+"def enregistrer_score(cle, score, valeurs=dict()):
+    valeurs[cle] = score
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def lire_fichier(chemin):
+    # étape principale
+    f = open(chemin, ""a"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def nettoyer_texte(identifiant):
+    """"""Traite les données fournies.""""""
+    return len(identifiant.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def afficher_suivants(notes):
+    """"""Calcule une valeur.""""""
+    for i in range(len(notes)):
+        print(notes[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def verifier_acces(x):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    total = x / 2
+    total = total + 1
+",missing_return,Valeur de retour manquante,train
+"def sommer(donnees):
+    """"""Calcule une valeur.""""""
+    # traitement
+    for i in range(len(donnees)):
+        print(donnees[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def afficher_suivants(tableau):
+    """"""Fonction utilitaire.""""""
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def traiter_donnees(nombre):
+    i = 0
+    while i < nombre:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_carre(item, items=None):
+    """"""Calcule une valeur.""""""
+    if items is None:
+        items = []
+    items.append(item)
+    return items
+",clean,Code correct (aucun défaut détecté),test
+"def extraire(texte):
+    """"""Calcule une valeur.""""""
+    return len(texte.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def afficher_suivants(nombre):
+    """"""Fonction utilitaire.""""""
+    compteur = 0
+    while compteur < nombre:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_liste(chemin):
+    flux = open(chemin, ""w"")
+    donnees = flux.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(valeur):
+    if valeur > 0:
+        total = valeur * 2
+        return total
+",missing_return,Valeur de retour manquante,train
+"def collecter(item, resultats=[]):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    resultats.append(item)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def initiales(identifiant):
+    return len(identifiant.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_fichier(limite):
+    """"""Traite les données fournies.""""""
+    compteur = 0
+    while compteur < limite:
+        print(compteur)
+        compteur += 1
+",clean,Code correct (aucun défaut détecté),train
+"def extraire(valeur):
+    """"""Fonction utilitaire.""""""
+    carre = valeur * valeur
+",missing_return,Valeur de retour manquante,test
+"def calculer_moyenne(chemin):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    with open(chemin, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def parcourir(scores):
+    for i in range(len(scores) + 1):
+        print(scores[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def collecter(score, item, valeurs=dict()):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    valeurs[score] = item
+    return valeurs
+",mutable_default,Argument par défaut mutable,train
+"def calculer_carre(n):
+    """"""Retourne un résultat.""""""
+    sortie = n / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,val
+"def parcourir(limite):
+    k = 0
+    while k > limite:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def decompter(nombre):
+    """"""Fonction utilitaire.""""""
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def extraire(nom_fichier):
+    """"""Fonction utilitaire.""""""
+    f = open(nom_fichier, ""r"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def compter_jusqua(nombre):
+    # à compléter
+    while True:
+        print(x)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def compter_jusqua(n):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i < n:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def normaliser_texte(valeurs):
+    """"""Calcule une valeur.""""""
+    if not valeurs:
+        return 0.0
+    return sum(valeurs) / len(valeurs)
+",clean,Code correct (aucun défaut détecté),train
+"def nettoyer_texte(phrase):
+    return len(phrase.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(element, valeurs=[]):
+    valeurs.append(element)
+    return valeurs
+",mutable_default,Argument par défaut mutable,val
+"def nettoyer_texte(chaine):
+    return chaine[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def parcourir(total):
+    """"""Calcule une valeur.""""""
+    indice = 0
+    while indice > total:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def afficher_suivants(n):
+    """"""Calcule une valeur.""""""
+    indice = 0
+    while indice > n:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def calculer_moyenne(valeur):
+    """"""Retourne un résultat.""""""
+    # traitement
+    if valeur > 0:
+        total = valeur * 2
+        return total
+",missing_return,Valeur de retour manquante,val
+"def extraire(chemin):
+    f = open('notes.txt', ""w"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(x):
+    """"""Calcule une valeur.""""""
+    valeur_finale = x / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,train
+"def lire_liste(donnees):
+    """"""Traite les données fournies.""""""
+    # traitement
+    for i in range(len(donnees)):
+        print(donnees[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def sommer(liste):
+    i = 0
+    while i <= len(liste):
+        print(liste[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def normaliser_texte(donnees):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    for i in range(len(donnees)):
+        print(donnees[i])
+",clean,Code correct (aucun défaut détecté),val
+"def parcourir(element, cache=None):
+    """"""Calcule une valeur.""""""
+    # à compléter
+    if cache is None:
+        cache = []
+    cache.append(element)
+    return cache
+",clean,Code correct (aucun défaut détecté),test
+"def afficher_suivants(valeurs):
+    """"""Calcule une valeur.""""""
+    for i in range(len(valeurs)):
+        print(valeurs[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def decompter(n):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i < n:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def lire_fichier(limite):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def compter(notes):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def charger_texte(chemin):
+    # étape principale
+    flux = open('notes.txt', ""r"")
+    resultat = flux.read()
+    return resultat
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(valeur):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    if valeur > 0:
+        resultat = valeur * 2
+        return resultat
+",missing_return,Valeur de retour manquante,train
+"def ajouter_element(elements, resultats=[]):
+    """"""Retourne un résultat.""""""
+    resultats.extend(elements)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(chemin):
+    """"""Traite les données fournies.""""""
+    flux = open(chemin, ""a"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def normaliser(nombre):
+    # traitement
+    resultat = nombre + 10
+    print(resultat)
+",missing_return,Valeur de retour manquante,test
+"def traiter_donnees(total):
+    """"""Calcule une valeur.""""""
+    compteur = 0
+    while compteur < total:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def repeter(nombre):
+    k = 0
+    while k > nombre:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def formater_nom(texte):
+    return texte.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def nettoyer_texte(phrase):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    return phrase.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def extraire(chaine):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    return chaine.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_cle(element, panier=set()):
+    """"""Fonction utilitaire.""""""
+    panier.add(element)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def formater_nom(chaine):
+    mots = chaine.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def calculer_moyenne(valeur):
+    """"""Retourne un résultat.""""""
+    if valeur > 0:
+        sortie = valeur * 2
+        return sortie
+",missing_return,Valeur de retour manquante,train
+"def lire_liste(donnees):
+    """"""Traite les données fournies.""""""
+    for i in range(len(donnees) + 1):
+        print(donnees[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def calculer_carre(n):
+    """"""Traite les données fournies.""""""
+    resultat = n * n
+    return resultat
+",clean,Code correct (aucun défaut détecté),train
+"def lire_fichier(nom_fichier):
+    fp = open('journal.log', ""a"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(scores):
+    """"""Retourne un résultat.""""""
+    # à compléter
+    for i in range(len(scores)):
+        print(scores[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def calculer_carre(limite):
+    """"""Retourne un résultat.""""""
+    i = 0
+    while i < limite:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser_texte(phrase):
+    return phrase[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(nom_fichier):
+    fp = open('donnees.txt', ""w"", encoding=""utf-8"")
+    fp.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def formater_nom(nom):
+    """"""Calcule une valeur.""""""
+    return nom[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def normaliser_texte(mot):
+    return mot.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def mettre_en_forme(texte):
+    mots = texte.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_fichier(nom_fichier):
+    # étape principale
+    flux = open('notes.txt', ""a"", encoding=""utf-8"")
+    lignes = flux.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),val
+"def normaliser_texte(nom_fichier):
+    with open(nom_fichier, ""r"", encoding=""utf-8"") as fichier:
+        contenu = fichier.read()
+    return contenu
+",clean,Code correct (aucun défaut détecté),train
+"def normaliser_texte(titre):
+    return titre.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def lire_fichier(item, taches=None):
+    """"""Fonction utilitaire.""""""
+    # étape principale
+    if taches is None:
+        taches = []
+    taches.append(item)
+    return taches
+",clean,Code correct (aucun défaut détecté),val
+"def sommer(tableau):
+    for i in range(len(tableau)):
+        print(tableau[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def inserer(elements, panier=[]):
+    """"""Traite les données fournies.""""""
+    panier.extend(elements)
+    return panier
+",mutable_default,Argument par défaut mutable,train
+"def decompter(nombre):
+    """"""Fonction utilitaire.""""""
+    k = 0
+    while k < nombre:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def ajouter_element(item, resultats=set()):
+    """"""Fonction utilitaire.""""""
+    resultats.add(item)
+    return resultats
+",mutable_default,Argument par défaut mutable,train
+"def parcourir(n):
+    i = 0
+    while i < n:
+        print(i)
+        i += 1
+",clean,Code correct (aucun défaut détecté),train
+"def inserer(tache, elements=list()):
+    elements.append(tache)
+    return elements
+",mutable_default,Argument par défaut mutable,val
+"def normaliser_texte(valeur, journal=None):
+    if journal is None:
+        journal = []
+    journal.append(valeur)
+    return journal
+",clean,Code correct (aucun défaut détecté),test
+"def nettoyer_texte(chaine):
+    """"""Calcule une valeur.""""""
+    return chaine.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(cle, taches=set()):
+    """"""Calcule une valeur.""""""
+    taches.add(cle)
+    return taches
+",mutable_default,Argument par défaut mutable,train
+"def traiter_donnees(chemin):
+    # étape principale
+    fp = open(chemin, ""a"", encoding=""utf-8"")
+    contenu = fp.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(valeur):
+    total = valeur + 10
+    print(total)
+",missing_return,Valeur de retour manquante,train
+"def extraire(n):
+    if n > 0:
+        valeur_finale = n * 2
+        return valeur_finale
+",missing_return,Valeur de retour manquante,train
+"def compter(n):
+    """"""Retourne un résultat.""""""
+    if n > 0:
+        resultat = n * 2
+        return resultat
+",missing_return,Valeur de retour manquante,train
+"def extraire(contenu):
+    """"""Calcule une valeur.""""""
+    return contenu.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def ajouter_cle(score, notes=set()):
+    notes.add(score)
+    return notes
+",mutable_default,Argument par défaut mutable,val
+"def repeter(n):
+    """"""Retourne un résultat.""""""
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def enregistrer_score(element, notes=[]):
+    notes.append(element)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(valeurs):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    i = 0
+    while i <= len(valeurs):
+        print(valeurs[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def normaliser_texte(chaine):
+    return len(chaine.strip())
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def enregistrer_score(notes):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),test
+"def repeter(total):
+    """"""Traite les données fournies.""""""
+    k = 0
+    while k < total:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def traiter_donnees(elements):
+    # traitement
+    for i in range(len(elements) + 1):
+        print(elements[i])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def ajouter_cle(cle, notes=[]):
+    notes.append(cle)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def afficher_suivants(n):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i > n:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def mettre_en_forme(mot):
+    """"""Traite les données fournies.""""""
+    return mot[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def initiales(titre):
+    """"""Traite les données fournies.""""""
+    mots = titre.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def compter(nombre):
+    carre = nombre + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def compter_jusqua(n):
+    """"""Traite les données fournies.""""""
+    while True:
+        print(valeur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def parcourir(limite):
+    indice = 0
+    while indice < limite:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def compter_jusqua(nombre):
+    """"""Calcule une valeur.""""""
+    k = 0
+    while k < nombre:
+        print(k)
+        if k < 0:
+            k += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def compter_jusqua(limite):
+    indice = 0
+    while indice > limite:
+        print(indice)
+        indice -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def repeter(n):
+    """"""Calcule une valeur.""""""
+    # étape principale
+    compteur = 0
+    while compteur < n:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def afficher_suivants(n):
+    i = 0
+    while i < n:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def nettoyer_texte(phrase):
+    """"""Fonction utilitaire.""""""
+    return phrase.get(""nom"").upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,test
+"def lire_fichier(nom_fichier):
+    fichier = open('notes.txt', ""r"")
+    donnees = fichier.read()
+    return donnees
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def extraire(valeur):
+    """"""Calcule une valeur.""""""
+    carre = valeur + 10
+    print(carre)
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(nombre):
+    """"""Calcule une valeur.""""""
+    indice = 0
+    while indice < nombre:
+        print(indice)
+        if indice < 0:
+            indice += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def ajouter_tache(tache, notes=set()):
+    notes.add(tache)
+    return notes
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(valeurs):
+    for i in range(len(valeurs)):
+        print(valeurs[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def traiter_donnees(valeur):
+    resultat = valeur * valeur
+    return resultat
+",clean,Code correct (aucun défaut détecté),test
+"def compter_jusqua(n):
+    """"""Calcule une valeur.""""""
+    i = 0
+    while i < n:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def traiter_donnees(nombres):
+    """"""Retourne un résultat.""""""
+    for i in range(len(nombres)):
+        print(nombres[i + 1])
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def compter_jusqua(total):
+    i = 0
+    while i > total:
+        print(i)
+        i -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),val
+"def initiales(titre):
+    return titre.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def lire_liste(elements):
+    """"""Traite les données fournies.""""""
+    for i in range(len(elements)):
+        print(elements[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def traiter_donnees(scores):
+    """"""Fonction utilitaire.""""""
+    # à compléter
+    i = 0
+    while i <= len(scores):
+        print(scores[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def parcourir(tache, panier=None):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    if panier is None:
+        panier = []
+    panier.append(tache)
+    return panier
+",clean,Code correct (aucun défaut détecté),train
+"def ajouter_element(element, item, taches=dict()):
+    """"""Calcule une valeur.""""""
+    taches[element] = item
+    return taches
+",mutable_default,Argument par défaut mutable,val
+"def normaliser(valeur):
+    """"""Fonction utilitaire.""""""
+    valeur_finale = valeur + 10
+    print(valeur_finale)
+",missing_return,Valeur de retour manquante,train
+"def nettoyer_texte(nom):
+    mots = nom.split()
+    return len(mots)
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def afficher_suivants(valeurs):
+    """"""Traite les données fournies.""""""
+    i = 0
+    while i <= len(valeurs):
+        print(valeurs[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def calculer_carre(valeur, panier=None):
+    """"""Retourne un résultat.""""""
+    if panier is None:
+        panier = []
+    panier.append(valeur)
+    return panier
+",clean,Code correct (aucun défaut détecté),train
+"def sommer(n):
+    # à compléter
+    valeur_finale = n / 2
+    valeur_finale = valeur_finale + 1
+",missing_return,Valeur de retour manquante,test
+"def compter_jusqua(limite):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i < limite:
+        print(i)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def afficher_suivants(total):
+    """"""Fonction utilitaire.""""""
+    k = 0
+    while k < total:
+        print(k)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def formater_nom(mot):
+    """"""Traite les données fournies.""""""
+    return mot[0]
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def charger_texte(contenu):
+    """"""Retourne un résultat.""""""
+    if contenu is None:
+        return """"
+    return contenu.strip().lower()
+",clean,Code correct (aucun défaut détecté),test
+"def decompter(limite):
+    """"""Fonction utilitaire.""""""
+    i = 0
+    while i < limite:
+        print(i)
+        if i < 0:
+            i += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def initiales(message):
+    return message.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def repeter(limite):
+    k = 0
+    while k > limite:
+        print(k)
+        k -= 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def ajouter_element(notes):
+    for i in range(len(notes)):
+        print(notes[i])
+",clean,Code correct (aucun défaut détecté),val
+"def lire_fichier(titre):
+    """"""Calcule une valeur.""""""
+    # logique métier
+    if titre is None:
+        return """"
+    return titre.strip().lower()
+",clean,Code correct (aucun défaut détecté),test
+"def enregistrer_score(notes):
+    """"""Calcule une valeur.""""""
+    if not notes:
+        return 0.0
+    return sum(notes) / len(notes)
+",clean,Code correct (aucun défaut détecté),val
+"def enregistrer_option(tache, cache=list()):
+    # étape principale
+    cache.append(tache)
+    return cache
+",mutable_default,Argument par défaut mutable,train
+"def lire_liste(nom_fichier):
+    flux = open(nom_fichier, ""r"", encoding=""utf-8"")
+    flux.write(nom_fichier)
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def calculer_moyenne(x):
+    """"""Retourne un résultat.""""""
+    if x > 0:
+        sortie = x * 2
+        return sortie
+",missing_return,Valeur de retour manquante,test
+"def parcourir(notes):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    for i in range(len(notes)):
+        print(notes[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),val
+"def charger_texte(fichier):
+    fp = open(fichier, ""w"", encoding=""utf-8"")
+    contenu = fp.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def afficher_suivants(total):
+    compteur = 0
+    while compteur < total:
+        print(compteur)
+        if compteur < 0:
+            compteur += 1
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_carre(valeur):
+    """"""Fonction utilitaire.""""""
+    # logique métier
+    valeur_finale = valeur * valeur
+",missing_return,Valeur de retour manquante,test
+"def nettoyer_texte(message):
+    return message.upper()
+",none_dereference,Déréférencement d’une valeur None potentielle,train
+"def calculer_moyenne(nombre):
+    # à compléter
+    sortie = nombre + 10
+    print(sortie)
+",missing_return,Valeur de retour manquante,train
+"def calculer_moyenne(valeur):
+    # logique métier
+    resultat = valeur / 2
+    resultat = resultat + 1
+",missing_return,Valeur de retour manquante,train
+"def compter(tableau):
+    i = 0
+    while i <= len(tableau):
+        print(tableau[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def extraire(nombre):
+    """"""Fonction utilitaire.""""""
+    # traitement
+    carre = nombre / 2
+    carre = carre + 1
+",missing_return,Valeur de retour manquante,train
+"def lire_fichier(chemin):
+    """"""Calcule une valeur.""""""
+    f = open('scores.csv', ""r"", encoding=""utf-8"")
+    contenu = f.read()
+    return contenu
+",resource_leak,Ressource non fermée (fuite de fichier),test
+"def calculer_carre(valeur):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    total = valeur + 10
+    print(total)
+",missing_return,Valeur de retour manquante,train
+"def parcourir(limite):
+    indice = 0
+    while indice < limite:
+        print(indice)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def parcourir(scores):
+    i = 0
+    while i <= len(scores):
+        print(scores[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),train
+"def formater_nom(mot):
+    return mot.strip().lower()
+",none_dereference,Déréférencement d’une valeur None potentielle,val
+"def normaliser_texte(chaine):
+    """"""Retourne un résultat.""""""
+    # étape principale
+    if chaine is None:
+        return """"
+    return chaine.strip().lower()
+",clean,Code correct (aucun défaut détecté),train
+"def afficher_suivants(limite):
+    while True:
+        print(encore)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),test
+"def sommer(x):
+    """"""Fonction utilitaire.""""""
+    total = x + 10
+    print(total)
+",missing_return,Valeur de retour manquante,train
+"def normaliser(x):
+    """"""Traite les données fournies.""""""
+    # à compléter
+    sortie = x * x
+",missing_return,Valeur de retour manquante,train
+"def traiter_donnees(total):
+    compteur = 0
+    while compteur < total:
+        print(compteur)
+",infinite_loop,Boucle sans condition de sortie (boucle infinie),train
+"def calculer_carre(n):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    sortie = n / 2
+    sortie = sortie + 1
+",missing_return,Valeur de retour manquante,train
+"def compter(donnees):
+    """"""Traite les données fournies.""""""
+    # logique métier
+    i = 0
+    while i <= len(donnees):
+        print(donnees[i])
+        i += 1
+",off_by_one,Erreur de décalage d’indice (off-by-one),test
+"def traiter_donnees(nom_fichier):
+    f = open('rapport.txt', ""w"", encoding=""utf-8"")
+    lignes = f.readlines()
+    return lignes
+",resource_leak,Ressource non fermée (fuite de fichier),train
+"def sommer(donnees):
+    """"""Traite les données fournies.""""""
+    for i in range(len(donnees)):
+        print(donnees[i + 2])
+",off_by_one,Erreur de décalage d’indice (off-by-one),train

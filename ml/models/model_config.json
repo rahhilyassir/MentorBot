@@ -1,0 +1,27 @@
+{
+  "vocab_size": 56,
+  "d_model": 64,
+  "nhead": 4,
+  "layers": 2,
+  "dim_ff": 128,
+  "max_len": 128,
+  "classes": [
+    "mutable_default",
+    "off_by_one",
+    "resource_leak",
+    "infinite_loop",
+    "missing_return",
+    "none_dereference",
+    "clean"
+  ],
+  "classes_fr": {
+    "mutable_default": "Argument par défaut mutable",
+    "off_by_one": "Erreur de décalage d’indice (off-by-one)",
+    "resource_leak": "Ressource non fermée",
+    "infinite_loop": "Boucle infinie",
+    "missing_return": "Valeur de retour manquante",
+    "none_dereference": "Déréférencement de None",
+    "clean": "Code correct"
+  },
+  "n_params": 79303
+}

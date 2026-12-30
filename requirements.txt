@@ -1,0 +1,22 @@
+# Backend FastAPI + agent + RAG + TTS
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+requests>=2.31
+python-multipart>=0.0.9
+
+# Deep Learning (classifieur CodeDefectTransformer)
+torch>=2.2
+numpy>=1.26
+matplotlib>=3.8
+
+# RAG local
+chromadb>=0.5
+langchain-text-splitters>=0.3
+pypdf>=4.0
+
+# Monitoring / tests / TTS Windows (SAPI via pywin32)
+psutil>=6.0
+pytest>=8.0
+httpx>=0.27
+pywin32>=306 ; sys_platform == "win32"

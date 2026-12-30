@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MentorBot — AI Programming Mentor Avatar (Projet H)</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">{}<span class="logo-dot"></span></div>
+    <div>
+      <h1>MentorBot <span class="brand-sub">AI Programming Mentor Avatar</span></h1>
+      <p class="brand-meta">Projet H · Agentic AI Avatars · ENSET Mohammedia — Encadrante : Asmae Ouhmida</p>
+    </div>
+  </div>
+  <div class="team-meta">NACHIT Taha · YASSIR Rahhil · MOHAMMED REDA EL ANSSARI</div>
+</header>
+
+<main class="layout">
+  <!-- ===================== COLONNE AVATAR ===================== -->
+  <section class="panel stage-panel">
+    <div class="panel-head">
+      <h2>Mentor 3D</h2>
+      <div class="state-chips">
+        <span id="chip-state" class="chip chip-idle">veille</span>
+        <span id="chip-emotion" class="chip chip-neutral">neutre</span>
+      </div>
+    </div>
+    <div class="stage" id="avatar-container">
+      <div class="stage-bg"></div>
+      <canvas id="avatar-canvas"></canvas>
+      <div class="stage-caption" id="stage-caption">MentorBot — prêt à analyser</div>
+      <div class="stage-fallback" id="avatar-fallback" hidden>WebGL indisponible — avatar 2D de secours</div>
+    </div>
+    <div class="speech-bubble" id="speech-bubble">
+      <div class="speech-head"><span class="speaker-dot"></span><strong>MentorBot</strong>
+        <button id="btn-replay" class="btn-ghost" title="Réécouter la dernière phrase">🔊 Réécouter</button>
+      </div>
+      <p id="speech-text">Bonjour ! Soumets-moi une fonction Python : je vais classifier le défaut, consulter ma documentation, générer et exécuter des tests, puis t'expliquer la correction.</p>
+    </div>
+    <form class="ask-form" id="ask-form" autocomplete="off">
+      <input id="ask-input" type="text" placeholder="Poser une question au mentor…" aria-label="Question au mentor">
+      <button type="button" id="btn-mic" class="btn-icon" title="Dicter la question (reconnaissance vocale)">🎤</button>
+      <button type="submit" id="btn-ask" class="btn-primary btn-small">Envoyer</button>
+    </form>
+    <div class="pipeline-note" id="pipeline-note">Pipeline : analyse statique → Deep Learning → RAG → tests sandbox → LLM → avatar → voix</div>
+  </section>
+
+  <!-- ===================== COLONNE ÉDITEUR ===================== -->
+  <section class="panel editor-panel">
+    <div class="panel-head">
+      <h2>Éditeur Python</h2>
+      <div class="editor-toolbar">
+        <select id="sample-select" aria-label="Exemple de code"></select>
+        <button id="btn-reset" class="btn-ghost" title="Recharger l'exemple">↺</button>
+      </div>
+    </div>
+    <div class="sample-desc" id="sample-desc"></div>
+    <div class="editor-wrap">
+      <div class="line-numbers" id="line-numbers" aria-hidden="true">1</div>
+      <textarea id="code-editor" spellcheck="false" autocomplete="off" wrap="off" aria-label="Code Python"></textarea>
+    </div>
+    <div class="editor-footer">
+      <span class="status-pill" id="analysis-status"><span class="spinner" id="status-spinner" hidden></span><span id="status-text">Prêt</span></span>
+      <button id="btn-analyze" class="btn-primary">▶ Analyser le code</button>
+    </div>
+  </section>
+
+  <!-- ===================== COLONNE RÉSULTATS ===================== -->
+  <section class="panel results-panel">
+    <div class="tabs" id="tabs">
+      <button class="tab-btn active" data-tab="diagnostic">🧠 Diagnostic</button>
+      <button class="tab-btn" data-tab="docs">📚 Documentation RAG</button>
+      <button class="tab-btn" data-tab="tests">🧪 Tests &amp; preuves</button>
+      <button class="tab-btn" data-tab="agent">🕵️ Trace de l'agent</button>
+    </div>
+
+    <div class="tab-content active" id="tab-diagnostic">
+      <div class="empty-state" id="diag-empty">
+        <div class="empty-icon">🩺</div>
+        <p>Cliquez sur <strong>« Analyser le code »</strong> pour obtenir un diagnostic complet :</p>
+        <ul>
+          <li>Classification du défaut par le <strong>CodeDefectTransformer</strong> (Deep Learning)</li>
+          <li>Anomalies confirmées par <strong>analyse statique AST</strong></li>
+          <li>Explication pédagogique et <strong>correction proposée</strong> par le LLM local</li>
+        </ul>
+      </div>
+      <div id="diag-content" hidden></div>
+    </div>
+
+    <div class="tab-content" id="tab-docs">
+      <div class="qa-log" id="qa-log" hidden></div>
+      <div class="empty-state" id="docs-empty">
+        <div class="empty-icon">📚</div>
+        <p>La documentation Python pertinente (RAG) apparaîtra ici après l'analyse.</p>
+      </div>
+      <div id="docs-content" hidden></div>
+    </div>
+
+    <div class="tab-content" id="tab-tests">
+      <div class="empty-state" id="tests-empty">
+        <div class="empty-icon">🧪</div>
+        <p>Les tests générés et leur exécution réelle en bac à sable (journal, code de sortie, durée) seront affichés ici.</p>
+      </div>
+      <div id="tests-content" hidden></div>
+    </div>
+
+    <div class="tab-content" id="tab-agent">
+      <div class="empty-state" id="agent-empty">
+        <div class="empty-icon">🕵️</div>
+        <p>La trace des outils sélectionnés et exécutés par l'agent (durées, statuts, décisions) sera affichée ici.</p>
+      </div>
+      <div id="agent-content" hidden></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>MentorBot v1.0 — Projet de Fin de Semestre : Agentic AI Avatars (Projet H)</span>
+  <span>LLM : local (Ollama) · Embeddings : nomic-embed-text · Deep Learning : PyTorch · Avatar : Three.js</span>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>
